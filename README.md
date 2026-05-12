@@ -1,18 +1,35 @@
 # qa-ia-portfolio
 
-Hub dos projetos QA + IA de Rafael Feltrim.
+Hub público dos projetos QA + IA de Rafael Feltrim.
 
-## Objetivo
+Este repositório organiza projetos, templates e boilerplates que demonstram a atuação como QA Pleno / SDET com engenharia de software e uso responsável de IA. Todos os links abaixo apontam para repositórios públicos ou para demos sanitizadas, sem histórico privado de clientes.
 
-Organizar os projetos por pilares (app+qa+ia, api+contratos, legado+robot, pocs de ia).
+[Portfolio](https://rafeltrim.github.io/portfolio) · [LinkedIn](https://linkedin.com/in/rafael-feltrim-me) · [GitHub Profile](https://github.com/RaFeltrim)
 
-## Como usar
+## Pilares
 
-1. Navegue pelos links dos pilares.
-2. Use este repositório como índice de vitrine técnica.
+| Pilar | Projeto público | Evidência |
+|---|---|---|
+| App + QA + IA | [Executive QA View Boilerplate](https://github.com/RaFeltrim/executive-qa-view-boilerplate) | Dashboard executivo offline, dados fictícios, insight local determinístico |
+| API & Contratos | [lasy-ai-crm](https://github.com/RaFeltrim/lasy-ai-crm) | Next.js 14, Supabase, Zod, Playwright, Vitest |
+| Legado + SDET | [sigeco-condo-access](https://github.com/RaFeltrim/sigeco-condo-access) | React, Express, JWT, Socket.IO, Vitest, Playwright, Cypress, Docker |
+| IA aplicada a QA | [us-avaliator Boilerplate](https://github.com/RaFeltrim/us-avaliator-boilerplate) | Pipeline multiagente offline para avaliar User Stories e gerar Gherkin |
 
-## Ações aplicadas nesta proposta
+## Projetos complementares
 
-- Remover links para repositórios privados.
-- Corrigir referência inconsistente para `Web_Mobile`.
-- Manter apenas links públicos ativos.
+- [secure-ai-studio](https://github.com/RaFeltrim/secure-ai-studio) — IA aplicada com Flask, Replicate, LGPD, rate limit e testes.
+- [QA-Guide](https://github.com/RaFeltrim/QA-Guide) — guia open source bilíngue para evolução em QA.
+- [sibisc-hub-cultural](https://github.com/RaFeltrim/sibisc-hub-cultural) — projeto acadêmico citável com React, Supabase, WCAG 2.1 AA e qa-gate Playwright.
+
+## Como usar este hub
+
+1. Comece pelos quatro pilares para entender o posicionamento profissional.
+2. Use os boilerplates como demos seguras em entrevistas ou apresentações técnicas.
+3. Use os projetos complementares para ver evidências de acessibilidade, segurança, testes e documentação.
+
+## Política de sanitização
+
+- Repositórios privados não são linkados como evidência pública.
+- Demos públicas usam dados fictícios.
+- Nomes de clientes, históricos internos e métricas não verificáveis ficam fora deste hub.
+- Projetos acadêmicos são citados apenas como evidência técnica pública, sem alterar a entrega congelada.
