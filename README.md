@@ -1,5 +1,17 @@
 # qa-ia-portfolio
 
+> **Status (17/12/2026):** hub de portfólio pausado desde mai/2026; conteúdo público sanitizado, sem dados de cliente.
+
+## Índice dos projetos (p01–p04)
+
+| Pasta | Tema |
+|---|---|
+| [`p01-app-qa-ia/`](p01-app-qa-ia/) | App + QA + IA |
+| [`p02-api-contratos/`](p02-api-contratos/) | API & contratos |
+| [`p03-legado-robot/`](p03-legado-robot/) | Legado + Robot/SDET |
+| [`p04-poc-ia/`](p04-poc-ia/) | PoC de IA aplicada a QA |
+
+
 Hub público dos projetos QA + IA de Rafael Feltrim.
 
 Este repositório organiza projetos, templates e boilerplates que demonstram a atuação como QA Pleno / SDET com engenharia de software e uso responsável de IA. Todos os links abaixo apontam para repositórios públicos ou para demos sanitizadas, sem histórico privado de clientes.
@@ -33,3 +45,7 @@ Este repositório organiza projetos, templates e boilerplates que demonstram a a
 - Demos públicas usam dados fictícios.
 - Nomes de clientes, históricos internos e métricas não verificáveis ficam fora deste hub.
 - Projetos acadêmicos são citados apenas como evidência técnica pública, sem alterar a entrega congelada.
+
+## Licença
+
+MIT — ver [LICENSE](LICENSE).
