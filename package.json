@@ -1,0 +1,18 @@
+{
+  "name": "qa-ia-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Hub público dos projetos QA + IA de Rafael Feltrim (docs-only; base Node mínima para o Quality Gate).",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "lint": "node scripts/check-docs.mjs",
+    "test": "playwright test"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.66.0"
+  }
+}
